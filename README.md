@@ -55,6 +55,6 @@ Full stack developer in Singapore, building backend systems and AI features.
 ### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fastumkj&theme=dracula" alt="Contributions over the last year" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Fastumkj&theme=dracula" alt="Top languages by repository" />
+  <img src="contributions.svg" width="100%" alt="Bar chart of GitHub contributions by month over the last year" />
+  <img src="languages.svg" width="100%" alt="Bar chart of the main language of each public repository" />
 </p>

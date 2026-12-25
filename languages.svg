@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 254" role="img" aria-label="Languages. Main language of each public repository">
+<title>Languages. Main language of each public repository</title>
+<style>text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; font-size: 16px; } .soft { fill: #9fb3c8; }</style>
+<rect x=".5" y=".5" width="899" height="253" rx="12" fill="#0f2338" stroke="#27435f"/>
+<text x="36" y="48" style="font-size:23px;font-weight:600">Languages</text>
+<text class="soft" x="36" y="74">Main language of each public repository</text>
+<text x="36" y="117">JavaScript</text><rect x="170" y="104" width="600" height="14" rx="7" fill="#1b3550"/><rect x="170" y="104" width="600" height="14" rx="7" fill="#4aa8e0"/><text class="soft" x="864" y="117" text-anchor="end">5 repos</text><text x="36" y="151">Java</text><rect x="170" y="138" width="600" height="14" rx="7" fill="#1b3550"/><rect x="170" y="138" width="360" height="14" rx="7" fill="#4aa8e0"/><text class="soft" x="864" y="151" text-anchor="end">3 repos</text><text x="36" y="185">HTML</text><rect x="170" y="172" width="600" height="14" rx="7" fill="#1b3550"/><rect x="170" y="172" width="120" height="14" rx="7" fill="#4aa8e0"/><text class="soft" x="864" y="185" text-anchor="end">1 repo</text><text x="36" y="219">Python</text><rect x="170" y="206" width="600" height="14" rx="7" fill="#1b3550"/><rect x="170" y="206" width="120" height="14" rx="7" fill="#4aa8e0"/><text class="soft" x="864" y="219" text-anchor="end">1 repo</text>
+</svg>
