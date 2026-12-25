@@ -1,6 +1,7 @@
 """Draws contributions.svg and languages.svg for the profile README from public GitHub data."""
 import datetime
 import json
+import os
 import random
 import re
 import urllib.request
@@ -9,8 +10,8 @@ from collections import Counter
 USER = 'Fastumkj'
 
 
-def fetch(address):
-    request = urllib.request.Request(address, headers={'User-Agent': 'profile-readme'})
+def fetch(address, headers={}):
+    request = urllib.request.Request(address, headers={'User-Agent': 'profile-readme', **headers})
     return urllib.request.urlopen(request, timeout=30).read().decode()
 
 
@@ -74,7 +75,7 @@ def contributions_card():
 
 
 def languages_card():
-    repositories = json.loads(fetch(f'https://api.github.com/users/{USER}/repos?per_page=100'))
+    repositories = json.loads(fetch(f'https://api.github.com/users/{USER}/repos?per_page=100', {'Authorization': f'Bearer {os.environ["GITHUB_TOKEN"]}'}))
     languages = Counter(repository['language'] for repository in repositories if repository['language'] and not repository['fork'])
     top = languages.most_common(5)
     drawing = ''
