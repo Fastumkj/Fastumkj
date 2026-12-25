@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="aquarium.svg" width="100%" alt="Pung Kah Jyun, full stack developer: backend systems and AI features, above a pixel-art aquarium" />
+  <img src="living-aquarium.svg" width="100%" alt="Pung Kah Jyun, full stack developer: backend systems and AI features, above a living pixel-art reef" />
 </p>
 
 <p align="center">
