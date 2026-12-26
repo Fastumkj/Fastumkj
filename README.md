@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pung-kahjyun/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" height="32" alt="LinkedIn" /></a>
-  <a href="https://kj-portfolio23.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-BD93F9?style=for-the-badge" height="32" alt="Portfolio" /></a>
+  <a href="https://kahjyun-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-BD93F9?style=for-the-badge" height="32" alt="Portfolio" /></a>
 </p>
 
 <img align="right" height="170" src="https://ugc.production.linktr.ee/oNArQiHESAWBf7wvBqdU_UeuweZqY56C975By" alt="Photo of Kah Jyun" />
